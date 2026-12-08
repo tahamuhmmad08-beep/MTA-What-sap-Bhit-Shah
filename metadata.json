@@ -1,0 +1,6 @@
+{
+  "name": "MTA WhatsApp Bhit Shah",
+  "description": "MTA WhatsApp Bhit Shah — Real-time colorful messaging, voice notes, video & photo sharing, status updates, groups, and live voice/video calls.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

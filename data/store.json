@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": "u_64a1ac70",
+      "name": "Muhammad Taha",
+      "phone": "03133205524",
+      "about": "Available on MTA WhatsApp Bhit Shah",
+      "avatar": "",
+      "pinHash": "9c50099e1540e14cf45c0c3413158caf:e7aa2f1098072e10ab3f9d10e976d239907d99ee276e8773b86d21e083d039c5",
+      "createdAt": "2026-12-07T05:28:47.590Z",
+      "lastSeen": "2026-12-07T05:53:03.160Z",
+      "contacts": []
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room_self_u_64a1ac70",
+      "type": "direct",
+      "name": "Muhammad (You)",
+      "description": "Your private cloud notes, saved videos, and voice memos",
+      "avatar": "",
+      "memberIds": [
+        "u_64a1ac70"
+      ],
+      "createdBy": "u_64a1ac70",
+      "createdAt": "2026-12-07T05:28:47.590Z",
+      "messages": [
+        {
+          "id": "msg_1796621368203_p7456",
+          "roomId": "room_self_u_64a1ac70",
+          "senderId": "u_64a1ac70",
+          "type": "image",
+          "text": "",
+          "mediaUrl": "/uploads/cac93850-f394-46cb-b36e-55ecb13e384e.jpg",
+          "fileName": "Screenshot_20261118_154712.JPG",
+          "fileSize": 207343,
+          "reactions": {},
+          "starredBy": [],
+          "readBy": [
+            "u_64a1ac70"
+          ],
+          "createdAt": "2026-12-07T05:29:28.940Z"
+        },
+        {
+          "id": "msg_1796622140252_r97j6",
+          "roomId": "room_self_u_64a1ac70",
+          "senderId": "u_64a1ac70",
+          "type": "text",
+          "text": "Hi",
+          "reactions": {},
+          "starredBy": [],
+          "readBy": [
+            "u_64a1ac70"
+          ],
+          "createdAt": "2026-12-07T05:42:20.981Z"
+        },
+        {
+          "id": "msg_1796622840286_ol9qy",
+          "roomId": "room_self_u_64a1ac70",
+          "senderId": "u_64a1ac70",
+          "type": "text",
+          "text": "Hi",
+          "reactions": {},
+          "starredBy": [],
+          "readBy": [
+            "u_64a1ac70"
+          ],
+          "createdAt": "2026-12-07T05:54:01.028Z"
+        }
+      ]
+    }
+  ],
+  "statuses": [],
+  "calls": []
+}
